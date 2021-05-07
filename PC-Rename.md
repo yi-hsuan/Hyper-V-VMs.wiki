@@ -1,5 +1,4 @@
-# PC-Rename
-* Copy this [script](https://github.com/yi-hsuan/PC-Rename/blob/master/Rename.ps1) and save as Rename.ps1 on your computer
+* Copy this [script](https://github.com/yi-hsuan/PC-Rename/blob/master/Rename.ps1) and save as Rename.ps1 on your computer or download this [script](PC-Rename_files/Rename.ps1)
 * Run PowerShell as Administrator
 * Change the directory to the ps file located
 * Run the commands below
