@@ -10,4 +10,4 @@ This script will checks VM for nesting comatability and configures if not proper
 > .\Enable-NestedVm.ps1 <VM name>
 ```  
 ## Reference
-
+* [RUN A NESTED VM ON KVM / QEMU VM IN HYPER-V](https://timothygruber.com/hyper-v-2/run-a-nested-vm-on-kvm-qemu-vm-in-hyper-v/)
