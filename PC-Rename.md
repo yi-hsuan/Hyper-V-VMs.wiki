@@ -3,7 +3,7 @@
 * Change the directory to the ps file located
 * Run the commands below
 ```PowerShell
-> PowerShell.exe -ExecutionPolicy Bypass
+> Set-ExecutionPolicy Bypass
 > .\Rename.ps1
 ```  
 ## Reference
